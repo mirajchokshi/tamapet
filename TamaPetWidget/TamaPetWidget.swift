@@ -22,7 +22,7 @@ struct PetTimelineProvider: TimelineProvider {
 
     func getTimeline(in context: Context, completion: @escaping (Timeline<PetEntry>) -> Void) {
         var entries: [PetEntry] = []
-        var pet = PetStore.shared.load()
+        let pet = PetStore.shared.load()
         let now = Date()
 
         // Generate entries every 30 minutes for the next 4 hours
