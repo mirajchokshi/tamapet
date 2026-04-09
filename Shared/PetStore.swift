@@ -2,7 +2,7 @@ import Foundation
 
 final class PetStore {
     static let shared = PetStore()
-    static let suiteName = "group.com.tamapet.shared"
+    static let suiteName = "group.com.mirajchokshi.tamapet"
     static let petKey = "pet_data"
 
     private let defaults: UserDefaults

@@ -1,0 +1,466 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		57D5371E8E97673CADAD9FA8 /* TamaPetWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FC4921748BCC55CE884564A4 /* TamaPetWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5839658036457D86E8DA924C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 012A0083F28263EE21079747 /* Assets.xcassets */; };
+		87220DDA3CD1DC5148D61968 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B57BD45F38A134BD8A40838D /* ContentView.swift */; };
+		8791A8211D00B511AA54D981 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 84BA334000FEDF52C221D959 /* Assets.xcassets */; };
+		9E4A503CEEEC50CCF3914DE6 /* PetModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C7568C1F08D8D0CEAA6BF6A /* PetModel.swift */; };
+		B74899556AA762E90825B0CA /* TamaPetWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEFB3512F7E1F62619B98184 /* TamaPetWidget.swift */; };
+		C710758C9850C8513EFAE280 /* PetModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C7568C1F08D8D0CEAA6BF6A /* PetModel.swift */; };
+		DAC6F3FA60E72BC4C162BD02 /* TamaPetApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2326FA4E350343FA6DE8A181 /* TamaPetApp.swift */; };
+		E0EC56373A8143C604FE85B8 /* PetStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3E20C7D541AF9F0E633F7CB /* PetStore.swift */; };
+		EC6DAE41BD9592ECE4A7F8E8 /* PetStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3E20C7D541AF9F0E633F7CB /* PetStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		03329EA5BE35BAB88AB71B09 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0B0AC62E6D9622E53B3E798C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A708556991DDC90CE6413AD4;
+			remoteInfo = TamaPetWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AAF319653BD86E3D83E4FD7B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				57D5371E8E97673CADAD9FA8 /* TamaPetWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		012A0083F28263EE21079747 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1B313A4FF2D056F663EF9E9B /* TamaPet.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TamaPet.entitlements; sourceTree = "<group>"; };
+		2326FA4E350343FA6DE8A181 /* TamaPetApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TamaPetApp.swift; sourceTree = "<group>"; };
+		37F2EF8FB1838FD1922DC695 /* TamaPet.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TamaPet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3C7568C1F08D8D0CEAA6BF6A /* PetModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetModel.swift; sourceTree = "<group>"; };
+		6F3346212BFF77DDC89B65F9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		7812F2115DDE4BDD88F77D23 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		84BA334000FEDF52C221D959 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AEFB3512F7E1F62619B98184 /* TamaPetWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TamaPetWidget.swift; sourceTree = "<group>"; };
+		B3E20C7D541AF9F0E633F7CB /* PetStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetStore.swift; sourceTree = "<group>"; };
+		B57BD45F38A134BD8A40838D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F88AEEB91A3D26CECEE036AB /* TamaPetWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TamaPetWidget.entitlements; sourceTree = "<group>"; };
+		FC4921748BCC55CE884564A4 /* TamaPetWidgetExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = TamaPetWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		26569AC70794A4550AF5D25D /* TamaPetApp */ = {
+			isa = PBXGroup;
+			children = (
+				012A0083F28263EE21079747 /* Assets.xcassets */,
+				B57BD45F38A134BD8A40838D /* ContentView.swift */,
+				6F3346212BFF77DDC89B65F9 /* Info.plist */,
+				1B313A4FF2D056F663EF9E9B /* TamaPet.entitlements */,
+				2326FA4E350343FA6DE8A181 /* TamaPetApp.swift */,
+			);
+			path = TamaPetApp;
+			sourceTree = "<group>";
+		};
+		651A105B5BEA9932502BA491 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				37F2EF8FB1838FD1922DC695 /* TamaPet.app */,
+				FC4921748BCC55CE884564A4 /* TamaPetWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		69DE175B8855645814AE3825 /* TamaPetWidget */ = {
+			isa = PBXGroup;
+			children = (
+				84BA334000FEDF52C221D959 /* Assets.xcassets */,
+				7812F2115DDE4BDD88F77D23 /* Info.plist */,
+				F88AEEB91A3D26CECEE036AB /* TamaPetWidget.entitlements */,
+				AEFB3512F7E1F62619B98184 /* TamaPetWidget.swift */,
+			);
+			path = TamaPetWidget;
+			sourceTree = "<group>";
+		};
+		9F039CF4321CF90CF45C5FE1 = {
+			isa = PBXGroup;
+			children = (
+				D0758F75A7FB6218D55D826C /* Shared */,
+				26569AC70794A4550AF5D25D /* TamaPetApp */,
+				69DE175B8855645814AE3825 /* TamaPetWidget */,
+				651A105B5BEA9932502BA491 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D0758F75A7FB6218D55D826C /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				3C7568C1F08D8D0CEAA6BF6A /* PetModel.swift */,
+				B3E20C7D541AF9F0E633F7CB /* PetStore.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		947BB56AD5892CEC3C0C2E25 /* TamaPet */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 37B8DF7324EE8AEDFB58C6E7 /* Build configuration list for PBXNativeTarget "TamaPet" */;
+			buildPhases = (
+				800F396C0F39EBB20E8E59BF /* Sources */,
+				E3A2EA862F2AB2A6B2F3C4BE /* Resources */,
+				AAF319653BD86E3D83E4FD7B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EE6A96E649A71D22164A8C1A /* PBXTargetDependency */,
+			);
+			name = TamaPet;
+			packageProductDependencies = (
+			);
+			productName = TamaPet;
+			productReference = 37F2EF8FB1838FD1922DC695 /* TamaPet.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A708556991DDC90CE6413AD4 /* TamaPetWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2D0437968583345B0B334CBE /* Build configuration list for PBXNativeTarget "TamaPetWidgetExtension" */;
+			buildPhases = (
+				E340C075B36C6A25936B7916 /* Sources */,
+				F47271A615559547D8F024AE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TamaPetWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = TamaPetWidgetExtension;
+			productReference = FC4921748BCC55CE884564A4 /* TamaPetWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0B0AC62E6D9622E53B3E798C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					947BB56AD5892CEC3C0C2E25 = {
+						DevelopmentTeam = "";
+					};
+					A708556991DDC90CE6413AD4 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = F8879797D922363D78BE5247 /* Build configuration list for PBXProject "TamaPet" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9F039CF4321CF90CF45C5FE1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 651A105B5BEA9932502BA491 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				947BB56AD5892CEC3C0C2E25 /* TamaPet */,
+				A708556991DDC90CE6413AD4 /* TamaPetWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E3A2EA862F2AB2A6B2F3C4BE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5839658036457D86E8DA924C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F47271A615559547D8F024AE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8791A8211D00B511AA54D981 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		800F396C0F39EBB20E8E59BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87220DDA3CD1DC5148D61968 /* ContentView.swift in Sources */,
+				C710758C9850C8513EFAE280 /* PetModel.swift in Sources */,
+				E0EC56373A8143C604FE85B8 /* PetStore.swift in Sources */,
+				DAC6F3FA60E72BC4C162BD02 /* TamaPetApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E340C075B36C6A25936B7916 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9E4A503CEEEC50CCF3914DE6 /* PetModel.swift in Sources */,
+				EC6DAE41BD9592ECE4A7F8E8 /* PetStore.swift in Sources */,
+				B74899556AA762E90825B0CA /* TamaPetWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EE6A96E649A71D22164A8C1A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A708556991DDC90CE6413AD4 /* TamaPetWidgetExtension */;
+			targetProxy = 03329EA5BE35BAB88AB71B09 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		026ED4FC550380821DE2F64B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		487902BFA4DB0AD95D9B1451 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TamaPetWidget/TamaPetWidget.entitlements;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = TamaPetWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.mirajchokshi.tamapet.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4D95103B014676FA40CFF8AE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TamaPetApp/TamaPet.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = TamaPetApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mirajchokshi.tamapet;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		56147F03E227D759F8FD316F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TamaPetApp/TamaPet.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = TamaPetApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mirajchokshi.tamapet;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7F4BE8BEF8CCB2EDA971F056 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TamaPetWidget/TamaPetWidget.entitlements;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = TamaPetWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.mirajchokshi.tamapet.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B105427DD60C62553478CF4F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2D0437968583345B0B334CBE /* Build configuration list for PBXNativeTarget "TamaPetWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				487902BFA4DB0AD95D9B1451 /* Debug */,
+				7F4BE8BEF8CCB2EDA971F056 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		37B8DF7324EE8AEDFB58C6E7 /* Build configuration list for PBXNativeTarget "TamaPet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				56147F03E227D759F8FD316F /* Debug */,
+				4D95103B014676FA40CFF8AE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F8879797D922363D78BE5247 /* Build configuration list for PBXProject "TamaPet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B105427DD60C62553478CF4F /* Debug */,
+				026ED4FC550380821DE2F64B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0B0AC62E6D9622E53B3E798C /* Project object */;
+}

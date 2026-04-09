@@ -1,0 +1,46 @@
+name: TamaPet
+options:
+  bundleIdPrefix: com.mirajchokshi
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16.0"
+  generateEmptyDirectories: true
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+targets:
+  TamaPet:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: TamaPetApp
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.mirajchokshi.tamapet
+        DEVELOPMENT_TEAM: ""
+        INFOPLIST_FILE: TamaPetApp/Info.plist
+        CODE_SIGN_ENTITLEMENTS: TamaPetApp/TamaPet.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    dependencies:
+      - target: TamaPetWidgetExtension
+  TamaPetWidgetExtension:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: TamaPetWidget
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.mirajchokshi.tamapet.widget
+        DEVELOPMENT_TEAM: ""
+        INFOPLIST_FILE: TamaPetWidget/Info.plist
+        CODE_SIGN_ENTITLEMENTS: TamaPetWidget/TamaPetWidget.entitlements
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks"
+    entitlements:
+      path: TamaPetWidget/TamaPetWidget.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.mirajchokshi.tamapet
